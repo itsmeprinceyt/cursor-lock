@@ -1,0 +1,3 @@
+- add itsme prince in the title
+- in the seo
+- vercel analtyics
