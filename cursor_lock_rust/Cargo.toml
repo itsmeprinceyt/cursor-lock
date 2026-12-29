@@ -1,0 +1,31 @@
+[package]
+name = "cursor_lock"
+version = "2.1.0"
+edition = "2024"
+description = "Cursor Lock - keeps the mouse cursor inside the game you are playing"
+license = "MIT"
+publish = false
+
+[[bin]]
+name = "cursor_lock"
+path = "src/main.rs"
+
+[dependencies]
+eframe = { version = "0.38.1", default-features = false, features = ["glow", "default_fonts", "links"] }
+windows = { version = "0.101.0", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Gdi",
+    "Win32_System_Diagnostics_ToolHelp",
+    "Win32_System_ProcessStatus",
+    "Win32_System_Threading",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+# Release profile tuned for a small, fast binary with low memory use.
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true

@@ -1,0 +1,32 @@
+/**
+ * Central place for every outbound link and shared site detail.
+ * Update a URL or version here and it changes everywhere on the website.
+ */
+
+export const LINKS = {
+  /** GitHub repository — used by “View source”, the open-source pill, and “Read the source”. */
+  githubRepo: "https://github.com/itsmeprinceyt/cursor-lock",
+
+  /** GitHub releases page. */
+  githubReleases: "https://github.com/itsmeprinceyt/cursor-lock/releases",
+
+  /** Direct download for the latest Windows build. */
+  downloadWindows:
+    "https://github.com/itsmeprinceyt/cursor-lock/releases/download/latest/Cursor.Lock.exe",
+
+  /** Author links. */
+  authorWebsite: "https://www.itsmeprince.com",
+  authorGithub: "https://github.com/itsmeprinceyt",
+} as const;
+
+/** Public site URL, overridable with NEXT_PUBLIC_SITE_URL at build time. */
+export const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://cursor-lock.vercel.app";
+
+export const SITE = {
+  name: "Cursor Lock",
+  version: "v2.0",
+  downloadSize: "12.9 MB",
+  authorName: "itsmeprinceyt",
+  authorHandle: "@itsmeprinceyt",
+} as const;
