@@ -141,7 +141,7 @@ export default function Home() {
 
       <footer className="hero-footer">
         <span className="footer-credit">
-          © 2026 Cursor Lock · by{" "}
+          © 2026 <a href={LINKS.website}>Cursor Lock</a> · by{" "}
           <a
             href={LINKS.authorWebsite}
             target="_blank"

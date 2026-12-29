@@ -4,6 +4,9 @@
  */
 
 export const LINKS = {
+  /** Public website URL — used for canonical/social metadata and the footer link. */
+  website: "https://cursor-lock.vercel.app",
+
   /** GitHub repository — used by “View source”, the open-source pill, and “Read the source”. */
   githubRepo: "https://github.com/itsmeprinceyt/cursor-lock",
 
@@ -19,9 +22,8 @@ export const LINKS = {
   authorGithub: "https://github.com/itsmeprinceyt",
 } as const;
 
-/** Public site URL, overridable with NEXT_PUBLIC_SITE_URL at build time. */
-export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://cursor-lock.vercel.app";
+/** Public site URL — always the hosted production site. */
+export const SITE_URL = LINKS.website;
 
 export const SITE = {
   name: "Cursor Lock",
